@@ -92,12 +92,6 @@ $allDurations   = fetchAll($pdo, 'SELECT DISTINCT duration FROM courses ORDER BY
         <div class="card course-card">
             <div style="background:linear-gradient(135deg,var(--primary),var(--secondary));padding:20px;color:#fff;">
                 <span style="opacity:.8;font-size:.75rem;text-transform:uppercase;"><?= htmlspecialchars($c['category']) ?></span>
-                <div style="font-size:2.2rem;margin-top:6px;">
-                    <?= match(strtolower($c['category']??'')) {
-                        'web development'=>'💻','data science'=>'📊','design'=>'🎨',
-                        'artificial intelligence'=>'🤖','marketing'=>'📣','business'=>'💼',default=>'📚'
-                    } ?>
-                </div>
             </div>
             <div class="card-body">
                 <span class="course-badge"><?= htmlspecialchars($c['category']) ?></span>

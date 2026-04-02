@@ -76,7 +76,7 @@ require_once __DIR__ . '/includes/header.php';
         <!-- Right: Visual card -->
         <div class="hero-visual">
             <div class="hero-card">
-                <h3><i class="fas fa-fire" style="color:#fbbf24;"></i> Popular Right Now</h3>
+                <h3>Popular Right Now</h3>
                 <div class="hero-card-list">
                     <?php foreach (array_slice($featuredCourses, 0, 4) as $c): ?>
                     <div class="hero-card-item">
@@ -84,7 +84,7 @@ require_once __DIR__ . '/includes/header.php';
                             'web development'      => 'code',
                             'data science'         => 'chart-line',
                             'design'               => 'paint-brush',
-                            'artificial intelligence','ai' => 'robot',
+                            'machine learning','ml' => 'brain',
                             'marketing'            => 'bullhorn',
                             default                => 'book'
                         } ?>"></i>
@@ -149,17 +149,6 @@ require_once __DIR__ . '/includes/header.php';
                     <span style="opacity:.8;font-size:.8rem;letter-spacing:.5px;text-transform:uppercase;">
                         <?= htmlspecialchars($course['category']) ?>
                     </span>
-                    <div style="font-size:2.5rem;margin-top:6px;">
-                        <?= match(strtolower($course['category'] ?? '')) {
-                            'web development'         => '💻',
-                            'data science'            => '📊',
-                            'design'                  => '🎨',
-                            'artificial intelligence' => '🤖',
-                            'marketing'               => '📣',
-                            'business'                => '💼',
-                            default                   => '📚'
-                        } ?>
-                    </div>
                 </div>
 
                 <div class="card-body">

@@ -90,7 +90,7 @@ $csrfToken = generateCsrfToken();
                         <select id="category" name="category" class="form-control" required>
                             <option value="">Select category...</option>
                             <?php
-                            $categories = ['Web Development','Data Science','Design','Artificial Intelligence','Marketing','Business','Other'];
+                            $categories = ['Web Development','Data Science','Design','Machine Learning','Marketing','Business','Other'];
                             foreach ($categories as $cat):
                             ?>
                                 <option value="<?= $cat ?>" <?= $course['category'] === $cat ? 'selected' : '' ?>>
@@ -116,7 +116,7 @@ $csrfToken = generateCsrfToken();
                     </div>
 
                     <div class="form-group">
-                        <label for="fee">Course Fee (₹) *</label>
+                        <label for="fee">Course Fee (Rs.) *</label>
                         <input type="number" id="fee" name="fee" class="form-control"
                                min="0" step="100"
                                value="<?= htmlspecialchars($course['fee']) ?>" required>

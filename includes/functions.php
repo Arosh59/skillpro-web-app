@@ -138,13 +138,13 @@ function execute(PDO $pdo, string $sql, array $params = []): bool {
 }
 
 /**
- * Format a fee value as currency (e.g. ₹ 25,000.00).
+ * Format a fee value as currency (e.g. Rs. 25,000.00).
  *
  * @param  float  $amount
  * @return string
  */
 function formatFee(float $amount): string {
-    return '₹ ' . number_format($amount, 2);
+    return 'Rs. ' . number_format($amount, 2);
 }
 
 /**

@@ -143,7 +143,7 @@ INSERT INTO courses (title, category, duration, fee, instructor_id, description)
 ('Python for Data Science',     'Data Science',      '4 Months',  18000.00, 2, 'Master Python programming, NumPy, Pandas, Matplotlib, and Scikit-learn for data analysis.'),
 ('UI/UX Design Fundamentals',   'Design',            '3 Months',  15000.00, 3, 'Learn design principles, wireframing, prototyping, and tools like Figma and Adobe XD.'),
 ('Digital Marketing Mastery',   'Marketing',         '2 Months',  10000.00, 1, 'Comprehensive course covering SEO, SEM, social media marketing, and content strategy.'),
-('Machine Learning with Python','Artificial Intelligence','5 Months',22000.00, 2, 'Deep dive into supervised and unsupervised learning, neural networks, and model deployment.'),
+('Machine Learning with Python','Machine Learning','5 Months',22000.00, 2, 'Deep dive into supervised and unsupervised learning, neural networks, and model deployment.'),
 ('Advanced JavaScript & React', 'Web Development',   '3 Months',  16000.00, 1, 'Master modern JavaScript ES6+, React.js, Redux, and build production-grade SPAs.'),
 ('Graphic Design with Adobe',   'Design',            '2 Months',   8000.00, 3, 'Learn Photoshop, Illustrator, and InDesign for professional graphic design.'),
 ('Business Communication',      'Business',          '1 Month',    5000.00, 2, 'Enhance professional communication skills including writing, presentations, and negotiation.');

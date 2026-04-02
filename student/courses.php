@@ -41,14 +41,8 @@ $enrollments = fetchAll($pdo,
             <!-- Banner -->
             <div style="background:linear-gradient(135deg,var(--primary),var(--secondary));padding:22px;color:#fff;">
                 <span style="opacity:.8;font-size:.75rem;text-transform:uppercase;letter-spacing:.5px;"><?= htmlspecialchars($e['category']) ?></span>
-                <div style="font-size:2.5rem;margin-top:8px;">
-                    <?= match(strtolower($e['category']??'')) {
-                        'web development'=>'💻','data science'=>'📊','design'=>'🎨',
-                        'artificial intelligence'=>'🤖','marketing'=>'📣','business'=>'💼',default=>'📚'
-                    } ?>
-                </div>
                 <span style="position:absolute;display:inline-block;top:0;right:0;margin:14px;background:rgba(255,255,255,.2);border-radius:var(--radius-full);padding:3px 12px;font-size:.78rem;font-weight:600;">
-                    <?= $e['mode'] === 'online' ? '🌐 Online' : '🏛️ On-Site' ?>
+                    <?= $e['mode'] === 'online' ? 'Online' : 'On-Site' ?>
                 </span>
             </div>
 

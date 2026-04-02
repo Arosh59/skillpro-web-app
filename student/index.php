@@ -89,7 +89,7 @@ $notices = fetchAll($pdo, 'SELECT * FROM notices ORDER BY date DESC LIMIT 3');
                         </div>
                     </div>
                     <span class="pill <?= $e['mode']==='online' ? 'pill-blue' : 'pill-purple' ?>">
-                        <?= $e['mode'] === 'online' ? '🌐 Online' : '🏛️ On-Site' ?>
+                        <?= $e['mode'] === 'online' ? 'Online' : 'On-Site' ?>
                     </span>
                 </div>
                 <?php endforeach; ?>

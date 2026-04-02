@@ -172,17 +172,6 @@ require_once __DIR__ . '/includes/header.php';
                             <span style="opacity:.8;font-size:.75rem;text-transform:uppercase;letter-spacing:.5px;">
                                 <?= htmlspecialchars($course['category']) ?>
                             </span>
-                            <div style="font-size:2.8rem;margin-top:8px;">
-                                <?= match(strtolower($course['category'] ?? '')) {
-                                    'web development'         => '💻',
-                                    'data science'            => '📊',
-                                    'design'                  => '🎨',
-                                    'artificial intelligence' => '🤖',
-                                    'marketing'               => '📣',
-                                    'business'                => '💼',
-                                    default                   => '📚'
-                                } ?>
-                            </div>
                             <span style="position:absolute;top:16px;right:16px;background:rgba(255,255,255,.2);
                                          border-radius:var(--radius-full);padding:4px 12px;font-size:.8rem;font-weight:600;">
                                 <?= htmlspecialchars($course['duration']) ?>

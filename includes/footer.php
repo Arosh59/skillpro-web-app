@@ -69,7 +69,7 @@
     <!-- Footer bottom bar -->
     <div class="footer-bottom">
         <p>&copy; <?= date('Y') ?> SkillPro Institute. All rights reserved.</p>
-        <p>Built with <i class="fas fa-heart" style="color:#e74c3c;"></i> for learners worldwide.</p>
+        <p>Built for learners worldwide.</p>
     </div>
 </footer>
 
