@@ -59,7 +59,7 @@
             <h4>Contact Info</h4>
             <ul class="footer-contact">
                 <li><i class="fas fa-map-marker-alt"></i> 123 Education Ave, Tech City, TC 10001</li>
-                <li><i class="fas fa-phone-alt"></i> +1 (800) 555-SKILL</li>
+                <li><i class="fas fa-phone-alt"></i> +1 (800) 555-245</li>
                 <li><i class="fas fa-envelope"></i> info@skillpro.com</li>
                 <li><i class="fas fa-clock"></i> Mon–Fri: 9:00 AM – 6:00 PM</li>
             </ul>
